@@ -3,7 +3,7 @@
 ## Hobby Ecosystem
 
 
-![Pixel Art](https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif)
+![Pixel Cat Typing](https://i.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)
 
 ### Languages & Databases
 
